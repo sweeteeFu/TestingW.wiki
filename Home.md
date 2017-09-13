@@ -3,3 +3,6 @@
 
 # Overview of the gameplay
 ![](wiki/Tulips.jpg)
+
+# Game Screens and Flow
+![](wiki/Koala.jpg)
