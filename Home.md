@@ -5,4 +5,4 @@
 ![](wiki/Tulips.jpg)
 
 # Game Screens and Flow
-![](wiki/Koala.jpg)
+![](wiki/Jellyfish.jpg)
