@@ -1,2 +1,2 @@
-[[images/Rose.jpg]]
+![](images/rose.jpg)
 Hello
