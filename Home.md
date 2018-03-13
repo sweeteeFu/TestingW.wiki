@@ -1,5 +1,5 @@
 # Team and Title Details
-![AAA](images/Rose.jpg)
+![AAA](/images/rose.jpg)
 # Overview of the gameplay
 ![](wiki/Tulips.jpg)
 
