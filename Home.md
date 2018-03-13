@@ -1,5 +1,5 @@
 # Team and Title Details
-![](wiki/Koala.jpg)
+![](images/Rose.jpg)
 
 # Overview of the gameplay
 ![](wiki/Tulips.jpg)
@@ -7,4 +7,3 @@
 # Game Screens and Flow
 ![](wiki/Jellyfish.jpg)
 
-![](wiki/images/Rose.jpg)
