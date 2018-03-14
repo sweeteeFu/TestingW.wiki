@@ -1,3 +1,5 @@
+![](wiki/Koala.jpg)
+
 ![](images/Lighthouse.jpg)
 
 # Team and Title Details
