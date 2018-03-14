@@ -1,3 +1,5 @@
+![](images/Lighthouse.jpg)
+
 # Team and Title Details
 ![](wiki/images/rose.jpg)
 
